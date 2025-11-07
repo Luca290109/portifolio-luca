@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luca Xavier - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container-header">
+            <h1 class="logo">Luca Xavier</h1>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <button id="theme-toggle" title="Alternar Modo Claro/Escuro"><i class="fas fa-moon"></i></button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="section-padrao bg-claro">
+            <div class="container-secao">
+                <h2></h2>
+                <div class="conteudo-inicio">
+                    <div class="texto-inicio">
+                        <p class="ola">Olá, me chamo</p>
+                        <p class="nome-completo">Luca Matheus Xavier</p>
+                        <blockquote class="citacao">
+                            "Um ser humano deve transformar informação em inteligência ou conhecimento. Tendemos a esquecer que nenhum computador jamais fará uma nova pergunta."
+                        </blockquote>
+                    </div>
+                    <div class="imagem-perfil-wrapper">
+                        <img src="image.png" alt="Foto Luca " class="imagem-perfil">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section-padrao bg-escuro">
+            <div class="container-secao">
+                <h2 class="titulo-secao">SOBRE MIM</h2>
+                <div class="conteudo-sobre">
+                    <div class="imagem-perfil-wrapper">
+                        <img src="image.png" alt="Foto Luca" class="imagem-perfil">
+                    </div>
+                    <div class="texto-sobre">
+                        <p>Meu nome é Luca, tenho 16 anos e atualmente curso Técnico em Informática (TI) no Colégio Cotemig. Sou uma pessoa dedicada, interessada em tecnologia e sempre em busca de aprender coisas novas. Gosto de desafios que me fazem evoluir tanto no aspecto pessoal quanto no profissional. Tenho interesse em áreas como programação, inovação e soluções digitais, e meu objetivo é construir uma carreira sólida no mundo da tecnologia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section-padrao bg-escuro">
+            <div class="container-secao">
+                <h2 class="titulo-secao">CONHECIMENTOS</h2>
+                <div class="conteudo-habilidades">
+                    <div class="imagem-perfil-wrapper">
+                         <img src="image.png" alt="Foto Luca" class="imagem-perfil">
+                    </div>
+                    <div class="lista-habilidades">
+                        <div class="skill-box">C#</div>
+                        <div class="skill-box">HTML/CSS</div>
+                        <div class="skill-box">SQL</div>
+                        <div class="skill-box">JAVASCRIPT</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="section-padrao bg-escuro">
+            <div class="container-secao">
+                <h2 class="titulo-secao">Projetos</h2>
+                <div class="conteudo-projetos">
+                     <div class="categoria-projeto">
+                        <h3>C#</h3>
+                        <div class="pastas">
+                            <i class="fas fa-folder pasta-icone"></i>
+                            <i class="fas fa-folder pasta-icone"></i>
+                        </div>
+                    </div>
+                    <div class="categoria-projeto">
+                        <h3>HTML/CSS</h3>
+                        <div class="pastas">
+                            <i class="fas fa-folder pasta-icone"></i>
+                            <i class="fas fa-folder pasta-icone"></i>
+                        </div>
+                    </div>
+                    <div class="categoria-projeto">
+                        <h3>SQL</h3>
+                        <div class="pastas">
+                            <i class="fas fa-folder pasta-icone"></i>
+                            <i class="fas fa-folder pasta-icone"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        </section>
+
+        <section id="contato" class="section-padrao bg-escuro">
+            <div class="container-secao">
+                <h2 class="titulo-secao">CONTATO</h2>
+                <div class="conteudo-contato">
+                    <div class="info-contato">
+                        <p class="item-contato"><i class="fas fa-phone-alt"></i> Telefone: (31) 98521-1111</p>
+                        <p class="item-contato"><i class="fas fa-envelope"></i> Gmail: lucamatheusxavier@gmail.com</p>
+                        <p class="item-contato"><i class="fab fa-instagram"></i> Instagram: luca.xavierr</p>
+                        <p class="item-contato"><i class="fab fa-github"></i> Github: Luca290109</p>
+                    </div>
+
+                    <form id="form-contato" class="form-contato">
+                        <h3>Envie uma mensagem</h3>
+                        <div class="form-group">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone:</label>
+                            <input type="tel" id="telefone" name="telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" required></textarea>
+                        </div>
+                        <button type="submit" id="btn-enviar">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <div id="meuModal" class="modal">
+            <div class="modal-conteudo">
+                <span class="fechar-modal">&times;</span>
+                <p id="modal-mensagem">Esta é uma mensagem de modal.</p>
+                <button id="fechar-btn">Entendi</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Luca Matheus Xavier. Todos os direitos reservados.</p>
+        <p>(31) 98521-1111</p>
+    </footer>
+
+    
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+</body>
+</html>
